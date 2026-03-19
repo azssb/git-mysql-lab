@@ -14,3 +14,6 @@ VALUES
 ('张三', '男', 20, '数据科学'),
 ('李四', '女', 21, '软件工程'),
 ('王五', '男', 22, '人工智能');
+-- 修改表结构，新增手机号字段
+ALTER TABLE student
+ADD COLUMN phone VARCHAR(20);
